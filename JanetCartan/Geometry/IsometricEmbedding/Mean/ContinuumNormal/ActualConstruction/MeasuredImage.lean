@@ -59,7 +59,9 @@ theorem imageChannel_eq_of_measurement_support
     simp only [reducedWeakOperator, ContinuousLinearMap.comp_add,
       ContinuousLinearMap.comp_finsetSum, ← ContinuousLinearMap.comp_assoc,
       measured_coefficient_eq_of_support _ _ χ _ _ (heq _)]
-  simp only [imageChannel, ← ContinuousLinearMap.comp_assoc, hweak]
+  ext1 u
+  rw [imageChannel_apply, imageChannel_apply]
+  exact DFunLike.congr_fun hweak (periodicBesselLift (cutoffMultiplier χsrc u))
 
 /-- The actual normalized coefficient extension at zero scale gives the
 literal frozen periodic image. The supplied plateau is the original measurement
