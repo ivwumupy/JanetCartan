@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "JanetCartanVerification.exists_local_isometric_embedding",
+    "JanetCartanVerification.exists_local_isometric_embedding_on"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}
